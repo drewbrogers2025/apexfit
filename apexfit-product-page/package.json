@@ -1,0 +1,9 @@
+{
+  "name": "apexfit-product-page",
+  "version": "1.0.0",
+  "description": "A modern premium Shopify-style product page with Gymshark-inspired design",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {}
+}

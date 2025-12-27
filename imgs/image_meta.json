@@ -1,0 +1,1692 @@
+[
+  {
+    "query": "Athletic wear lifestyle photo, fitness model wearing gym clothes, dynamic pose, modern fitness brand style",
+    "image_info": {
+      "url": "https://media.istockphoto.com/id/637772330/photo/gym-lovers-unite.jpg?s=612x612&w=0&k=20&c=jWjNPJ-4bOtbnBFhFRLhiClAMsEiBScFlGtD5kC8TJo=",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 45777,
+      "width": 612,
+      "height": 408,
+      "total_pixels": 249696,
+      "basic_score": 0.7690998790894926,
+      "file_name": "group-fitness-models-athletic-wear-studio-portrait.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image effectively captures the 'fitness model' and 'athletic wear' aspects with high professional quality. The lighting is excellent, emphasizing physique. However, the pose is a static group portrait rather than the 'dynamic pose' requested in the prompt, which slightly lowers the relevance score for that specific constraint.",
+      "file_name": "group-fitness-models-athletic-wear-studio-portrait.jpg",
+      "caption": "A group portrait of five smiling fitness models, three men and two women, standing together in athletic wear against a dark grey textured background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Athletic wear lifestyle photo, fitness model wearing gym clothes, dynamic pose, modern fitness brand style",
+    "image_info": {
+      "url": "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/49067/large_thumb%403x.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 3408126,
+      "width": 2025,
+      "height": 1140,
+      "total_pixels": 2308500,
+      "basic_score": 0.5190683070495922,
+      "file_name": "fitness-models-athletic-wear-sand-dunes.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is excellent, perfectly capturing the fitness lifestyle and athletic wear theme with professional lighting and composition. The setting creates a high-end brand aesthetic. There are no visible watermarks.",
+      "file_name": "fitness-models-athletic-wear-sand-dunes.jpg",
+      "caption": "Three fitness models, one male and two females, posing confidently on white sand dunes wearing stylish black and white athletic apparel against a clear blue sky.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Athletic wear lifestyle photo, fitness model wearing gym clothes, dynamic pose, modern fitness brand style",
+    "image_info": {
+      "url": "https://hips.hearstapps.com/hmg-prod/images/workout-clothes-main-67b7846c575ef.png?crop=0.663xw:0.995xh;0.337xw,0.00481xh&resize=1200:*",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 549746,
+      "width": 1200,
+      "height": 1201,
+      "total_pixels": 1441200,
+      "basic_score": 0.8983686341106242,
+      "file_name": "fitness-model-athletic-wear-collage-red-blue-background.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query and prompt, showcasing a fitness model in two distinct athletic outfits. The studio lighting is professional, and the graphic red and blue background adds a modern, brand-focused aesthetic. The image is sharp, free of overlay watermarks, and highly suitable for commercial or editorial use.",
+      "file_name": "fitness-model-athletic-wear-collage-red-blue-background.jpg",
+      "caption": "A diptych studio shot of a female fitness model posing in two different athletic outfits against a graphic red and blue background; on the left, she wears a blue long-sleeve zip-up top with black biker shorts, and on the right, a black sports bra with dark teal leggings.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Athletic wear lifestyle photo, fitness model wearing gym clothes, dynamic pose, modern fitness brand style",
+    "image_info": {
+      "url": "https://i.pinimg.com/736x/98/29/5a/98295a4eb343c9f05c67c64ee07cefe1.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 87344,
+      "width": 713,
+      "height": 1200,
+      "total_pixels": 855600,
+      "basic_score": 0.8934276484910451,
+      "file_name": "tattooed-fitness-model-black-gym-wear-medicine-ball.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly aligns with the search query, featuring a professional fitness model in modern athletic wear. The lighting is excellent, accentuating the subject's physique and the details of the clothing. The composition is clean against a neutral background, making it ideal for commercial or lifestyle use. There are no visible watermarks.",
+      "file_name": "tattooed-fitness-model-black-gym-wear-medicine-ball.jpg",
+      "caption": "A smiling, muscular female fitness model with arm tattoos poses against a grey textured wall, wearing a black sports bra and leggings with mesh cutouts, resting one foot on a medicine ball.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Athletic wear lifestyle photo, fitness model wearing gym clothes, dynamic pose, modern fitness brand style",
+    "image_info": {
+      "url": "https://s1.r29static.com/bin/entry/f37/0,0,2000,2400/720x864,85/2242431/image.webp",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 160104,
+      "width": 720,
+      "height": 864,
+      "total_pixels": 622080,
+      "basic_score": 0.8912490389904305,
+      "file_name": "fitness-lifestyle-model-black-activewear-graphic-border.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 90.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 85.0,
+      "explanation": "The image strongly matches the search query, featuring a model in athletic wear in a lifestyle setting. The addition of the graphic art border gives it a distinct 'modern fitness brand' editorial look, making it ideal for social media or blog content, though less suitable if a raw, unedited photo is required. The subject is sharp and well-lit.",
+      "file_name": "fitness-lifestyle-model-black-activewear-graphic-border.jpg",
+      "caption": "A fitness model with dreadlocks wearing a black sports bra and leggings crouching in a park with pink hydrangeas, framed by a decorative pink and orange graphic border.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Gym fitness clothing product flat lay, athletic apparel spread, professional e-commerce style",
+    "image_info": {
+      "url": "https://media.istockphoto.com/id/818706894/photo/flat-lay-with-sportswear-with-sneakers-fitness-tracker-and-sports-bottle-isolated-on-grey.jpg?s=612x612&w=0&k=20&c=sC4BJZ4gtM8ks6YaPYrI3F_FOUny9LyGH3ez6dJO8Xw=",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 23193,
+      "width": 612,
+      "height": 408,
+      "total_pixels": 249696,
+      "basic_score": 0.7656353979683542,
+      "file_name": "gym-apparel-flat-lay-fitness-outfit.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt. It features a professional flat lay of gym apparel (leggings, bra, shoes) and accessories on a clean white background, ideal for e-commerce or editorial use. The composition is balanced and the lighting is even.",
+      "file_name": "gym-apparel-flat-lay-fitness-outfit.jpg",
+      "caption": "A neatly arranged flat lay of women's athletic gear on a white background, including black leggings, a textured sports bra, grey and pink sneakers, a water bottle, and a smart fitness band.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Gym fitness clothing product flat lay, athletic apparel spread, professional e-commerce style",
+    "image_info": {
+      "url": "https://i.pinimg.com/originals/71/57/57/71575787a151dc2d8bbbc91ed5467dc7.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 68093,
+      "width": 640,
+      "height": 640,
+      "total_pixels": 409600,
+      "basic_score": 0.8272735988985925,
+      "file_name": "nike_gym_apparel_flat_lay_wood_background.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image perfectly matches the search query, presenting a classic flat lay of gym apparel. The composition is balanced and aesthetically pleasing using the knolling technique. The wooden background adds texture suitable for social media marketing, although the presence of older technology (wired headphones, older smartphone) slightly dates the image.",
+      "file_name": "nike_gym_apparel_flat_lay_wood_background.jpg",
+      "caption": "A neatly arranged flat lay of women's fitness gear on a rustic wooden surface, featuring grey Nike leggings, a coral sports bra, patterned running shoes, a black water bottle, and a smartphone with wired earphones.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Gym fitness clothing product flat lay, athletic apparel spread, professional e-commerce style",
+    "image_info": {
+      "url": "https://media.istockphoto.com/id/637416852/photo/top-view-flat-lay-mockup-sports-and-fitness-background.jpg?s=612x612&w=0&k=20&c=Lv2mCiVOdFykFi8SGemCNrMbUmRD4T3S_0Yg9UrS-7M=",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 40271,
+      "width": 612,
+      "height": 408,
+      "total_pixels": 249696,
+      "basic_score": 0.7682609802129085,
+      "file_name": "gym-fitness-flat-lay-pink-teal-yellow-background.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly executes the requested concept of a gym apparel flat lay. The composition is balanced and professional, utilizing a vibrant color palette (pink, teal, and yellow) that is highly suitable for e-commerce or lifestyle marketing. The inclusion of fitness accessories like dumbbells and healthy nutrition (apple/water) enhances the 'fitness lifestyle' theme. There are no visible watermarks.",
+      "file_name": "gym-fitness-flat-lay-pink-teal-yellow-background.jpg",
+      "caption": "A vibrant flat lay arrangement of women's fitness gear on a yellow background, featuring a pink and teal sports bra, matching leggings, pink running shoes, dumbbells, a green apple, and a reusable water bottle.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Gym fitness clothing product flat lay, athletic apparel spread, professional e-commerce style",
+    "image_info": {
+      "url": "https://media.istockphoto.com/id/517603264/photo/sport-wear-flat-lay.jpg?s=612x612&w=0&k=20&c=G9G6kkiEBE7RUZBh5hyEnOKKQwcYY0806BsESgTJpl4=",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 35504,
+      "width": 612,
+      "height": 408,
+      "total_pixels": 249696,
+      "basic_score": 0.7675316478543364,
+      "file_name": "gym-apparel-flat-lay-blue-shirt-shorts-shoes.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 95.0,
+      "overall_score": 97.0,
+      "explanation": "The image is an exemplary match for the search query and prompt. It features a high-quality, professional flat lay of a complete gym outfit (shirt, shorts, shoes) arranged neatly on a clean white background, which is the gold standard for e-commerce product photography. The lighting is even, casting minimal shadows, and the colors are vibrant. There is a very small, unobtrusive logo in the bottom left corner, but the main subject is entirely clear.",
+      "file_name": "gym-apparel-flat-lay-blue-shirt-shorts-shoes.jpg",
+      "caption": "A professional flat lay composition of men's athletic wear, featuring a bright blue moisture-wicking t-shirt, black running shorts, and grey running shoes arranged on a white background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Gym fitness clothing product flat lay, athletic apparel spread, professional e-commerce style",
+    "image_info": {
+      "url": "https://media.istockphoto.com/id/1085335682/photo/womens-fitness-outfit-isolated-on-white-background.jpg?s=612x612&w=0&k=20&c=mEfIO5xQRJ0-WqaUt1O-cP1MoLpdu1vJbcD7BUBep0M=",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 34550,
+      "width": 612,
+      "height": 408,
+      "total_pixels": 249696,
+      "basic_score": 0.7673853557821049,
+      "file_name": "gym-fitness-apparel-flat-lay-white-background.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent match for the search query and prompt. It effectively utilizes a professional flat lay composition with a clean white background, which is the standard for e-commerce. The arrangement of clothing and accessories is symmetrical and visually appealing, with even lighting that highlights the textures of the fabrics.",
+      "file_name": "gym-fitness-apparel-flat-lay-white-background.jpg",
+      "caption": "A top-down flat lay composition of women's athletic wear arranged on a white background, featuring leggings, a peach sports bra, a white mesh tank top, sneakers, gold dumbbells, and headphones.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Black fitness leggings product photo, athletic wear, professional e-commerce lighting",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/51VRbc+dSqL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 23684,
+      "width": 548,
+      "height": 1000,
+      "total_pixels": 548000,
+      "basic_score": 0.8458479079845292,
+      "file_name": "black-athletic-leggings-with-phone-pocket-side-view.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an exemplary e-commerce product shot that perfectly matches the search query and prompt. It clearly displays the fit, material, and features (such as the side phone pocket) of the black leggings against a clean white background with professional lighting.",
+      "file_name": "black-athletic-leggings-with-phone-pocket-side-view.jpg",
+      "caption": "A model showcasing black high-waisted athletic leggings with a side pocket holding a white smartphone, posed against a white background to highlight the fit and functionality.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Black fitness leggings product photo, athletic wear, professional e-commerce lighting",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/61lnifOtK7L._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 33524,
+      "width": 769,
+      "height": 1000,
+      "total_pixels": 769000,
+      "basic_score": 0.8923992149983531,
+      "file_name": "black-athletic-leggings-side-pocket-fitness-wear.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image perfectly aligns with the search query and prompt. It showcases black fitness leggings with professional e-commerce lighting against a clean background. The angle highlights the fit, stitching, and functional side pocket effectively, making it ideal for product listings.",
+      "file_name": "black-athletic-leggings-side-pocket-fitness-wear.jpg",
+      "caption": "Side view of black high-waisted athletic leggings with a functional side pocket and visible contour stitching, modeled on a white background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Black fitness leggings product photo, athletic wear, professional e-commerce lighting",
+    "image_info": {
+      "url": "https://www.zensah.com/cdn/shop/products/SeamlessBlack_1600x.jpg?v=1756475784",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 246379,
+      "width": 1200,
+      "height": 1200,
+      "total_pixels": 1440000,
+      "basic_score": 0.8909909117273397,
+      "file_name": "black-high-waist-athletic-leggings-outdoor-lifestyle.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 75.0,
+      "explanation": "The image clearly showcases black fitness leggings on a model, making it highly relevant to the subject matter. However, the lighting is harsh natural sunlight rather than the requested 'professional e-commerce lighting' (which usually implies soft studio lighting), and the background is a weathered outdoor setting rather than a clean studio backdrop. It works well as a lifestyle product shot but lacks the polish of a high-end catalog image.",
+      "file_name": "black-high-waist-athletic-leggings-outdoor-lifestyle.jpg",
+      "caption": "A model standing outdoors wearing high-waisted seamless black athletic leggings and a matching grey sports bra, positioned against a white garage door and weathered wall.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Black fitness leggings product photo, athletic wear, professional e-commerce lighting",
+    "image_info": {
+      "url": "http://www.shopsweatshaper.com/cdn/shop/products/Leggings_black.jpg?v=1617638919",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 97067,
+      "width": 1024,
+      "height": 1477,
+      "total_pixels": 1512448,
+      "basic_score": 0.8356715006427787,
+      "file_name": "black-capri-fitness-leggings-ecommerce-shot.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 85.0,
+      "explanation": "The image is a high-quality e-commerce shot that aligns perfectly with the search query for black fitness leggings. The lighting is professional and the background is clean white. The circular inset graphic displaying sweat details adds functional context (implying thermal or wicking properties) which is useful for product listings, though it breaks the pure 'lifestyle' aesthetic slightly.",
+      "file_name": "black-capri-fitness-leggings-ecommerce-shot.jpg",
+      "caption": "A professional product photograph of black capri-length athletic leggings worn by a model with black sneakers against a white background, featuring a circular detail inset showing moisture on skin and fabric.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Black fitness leggings product photo, athletic wear, professional e-commerce lighting",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/71Kf5AekXyL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 102193,
+      "width": 751,
+      "height": 1000,
+      "total_pixels": 751000,
+      "basic_score": 0.8974637139503722,
+      "file_name": "black-fitness-leggings-athletic-wear-model.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is an excellent representation of the search query, showcasing the black leggings clearly in a professional lifestyle setting. The lighting effectively highlights the fit and material of the product without harsh shadows. The resolution is high, and the composition is well-balanced for e-commerce use.",
+      "file_name": "black-fitness-leggings-athletic-wear-model.jpg",
+      "caption": "A fitness model posing in black high-waisted athletic leggings and a matching sports bra against a modern gray stone wall, wearing white sneakers and crew socks.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "High-quality fitness apparel product photo, black athletic t-shirt front view, professional studio lighting, clean background",
+    "image_info": {
+      "url": "https://tailoredathlete.com/cdn/shop/files/blackessentialt-89.jpg?v=1749874737",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 70857,
+      "width": 800,
+      "height": 1200,
+      "total_pixels": 960000,
+      "basic_score": 0.9025466174843338,
+      "file_name": "black-athletic-fit-t-shirt-mens-fitness-apparel.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query for fitness apparel. It features a fitted black t-shirt on a muscular model, clearly demonstrating the athletic cut. The lighting is professional, highlighting muscle definition and fabric texture. The background is clean and neutral (concrete style), keeping the focus on the product. There are no watermarks.",
+      "file_name": "black-athletic-fit-t-shirt-mens-fitness-apparel.jpg",
+      "caption": "A fit male model wearing a tight black athletic t-shirt and light beige trousers, posing against a minimal concrete wall background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "High-quality fitness apparel product photo, black athletic t-shirt front view, professional studio lighting, clean background",
+    "image_info": {
+      "url": "https://joesusa.com/cdn/shop/files/black-front_a6672d16-e232-4841-bde5-9f7d83e2ad19.jpg?v=1757081280",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 39641,
+      "width": 1136,
+      "height": 1136,
+      "total_pixels": 1290496,
+      "basic_score": 0.8997469144035148,
+      "file_name": "black-athletic-performance-tshirt-front-view.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent match for the search query, featuring a high-quality ghost mannequin shot of a black athletic t-shirt. The professional lighting effectively highlights the fabric's sheen and texture, characteristic of fitness apparel, which is often difficult to capture on black garments. The background is clean and white, making it ideal for e-commerce.",
+      "file_name": "black-athletic-performance-tshirt-front-view.jpg",
+      "caption": "A front view of a plain black athletic performance t-shirt with short sleeves and a crew neck, displaying a subtle sheen indicative of moisture-wicking material, set against a pure white background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "High-quality fitness apparel product photo, black athletic t-shirt front view, professional studio lighting, clean background",
+    "image_info": {
+      "url": "http://bangclothes.com/cdn/shop/products/Bang-Clothes-Miami-IRON-BLACK-Workout-Compression-T-shirt-Men-Fitness-Gym-CrossFit-1.jpg?v=1648068992",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 192049,
+      "width": 1080,
+      "height": 1350,
+      "total_pixels": 1458000,
+      "basic_score": 0.8635608654740402,
+      "file_name": "black-athletic-fitness-tshirt-front-view.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query and prompt. It features a professional studio composition with excellent lighting that highlights the fabric texture and the athletic fit on the model. The background is clean, making it ideal for e-commerce or product display.",
+      "file_name": "black-athletic-fitness-tshirt-front-view.jpg",
+      "caption": "A front view of a muscular male model wearing a fitted black athletic t-shirt with a small white 'BANG!' logo on the chest, set against a plain white studio background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "High-quality fitness apparel product photo, black athletic t-shirt front view, professional studio lighting, clean background",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/61omzEIOW5L._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 37232,
+      "width": 700,
+      "height": 1000,
+      "total_pixels": 700000,
+      "basic_score": 0.8824793797123971,
+      "file_name": "mens-black-athletic-fitness-tshirt-front-view.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query for a black fitness t-shirt product photo. It features professional studio lighting that highlights the sheen and texture of the athletic fabric against a clean white background. There are no watermarks or distractions.",
+      "file_name": "mens-black-athletic-fitness-tshirt-front-view.jpg",
+      "caption": "A front-view product photograph of a male model wearing a plain black moisture-wicking athletic t-shirt with raglan sleeves against a white background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "High-quality fitness apparel product photo, black athletic t-shirt front view, professional studio lighting, clean background",
+    "image_info": {
+      "url": "https://bangclothes.com/cdn/shop/products/Bang-Clothes-Miami-IRON-BLACK-Workout-Compression-T-shirt-Men-Fitness-Gym-CrossFit-2.jpg?v=1741186161&width=1946",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 192914,
+      "width": 1080,
+      "height": 1350,
+      "total_pixels": 1458000,
+      "basic_score": 0.8636334342957853,
+      "file_name": "black-athletic-tshirt-back-view-fitness-apparel.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 80.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 85.0,
+      "explanation": "The image is a high-quality, professional studio photograph that matches the search query for fitness apparel well. However, it shows the back view of the t-shirt, whereas the prompt specifically requested a 'front view'. Despite this directional mismatch, the image quality, lighting, and absence of watermarks make it a strong asset for e-commerce contexts where multiple angles are desired.",
+      "file_name": "black-athletic-tshirt-back-view-fitness-apparel.jpg",
+      "caption": "Back view of a muscular male model wearing a fitted black athletic t-shirt with a small circular logo on the upper back, paired with red shorts against a clean white studio background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shorts fitness apparel, athletic wear product photo",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/71PkyE4OGbL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 61806,
+      "width": 769,
+      "height": 1000,
+      "total_pixels": 769000,
+      "basic_score": 0.8954456449240995,
+      "file_name": "mens-black-running-shorts-with-phone-pocket.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent representation of the search query. It is a professional product shot with sharp focus, showcasing key features like the drawstring waistband and the functionality of the side pocket for holding a phone. The lighting highlights the fabric texture effectively, and the clean white background makes it ideal for e-commerce.",
+      "file_name": "mens-black-running-shorts-with-phone-pocket.jpg",
+      "caption": "A detailed product shot of men's black athletic running shorts, featuring an elastic waistband with drawstrings and a model demonstrating the utility of the side zipper pocket by inserting a smartphone.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shorts fitness apparel, athletic wear product photo",
+    "image_info": {
+      "url": "https://goalfive.com/cdn/shop/products/Indie-Training-Short-Navy-Front_2ec0fc18-3c6b-4939-af74-f722d951d79a.jpg?v=1650154607&width=800",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 72800,
+      "width": 800,
+      "height": 1000,
+      "total_pixels": 800000,
+      "basic_score": 0.8997294886357845,
+      "file_name": "navy-blue-womens-athletic-running-shorts.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is a perfect match for the search query, presenting a professional, high-resolution e-commerce product shot. The lighting is even, allowing for clear visibility of the fabric texture and design details like the waistband. There are no watermarks or visual noise.",
+      "file_name": "navy-blue-womens-athletic-running-shorts.jpg",
+      "caption": "A close-up studio photograph showing the front view of a pair of navy blue women's athletic running shorts with an elastic waistband and a small logo on the hem.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shorts fitness apparel, athletic wear product photo",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/51S0aVKJnXL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 53618,
+      "width": 848,
+      "height": 1000,
+      "total_pixels": 848000,
+      "basic_score": 0.9031718569545951,
+      "file_name": "grey-athletic-running-shorts-zipper-pocket.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is an excellent match for the search query, presenting a high-resolution, professional product shot on a clean white background. It effectively highlights key features like the zippered pocket and fabric texture without any distracting elements or watermarks.",
+      "file_name": "grey-athletic-running-shorts-zipper-pocket.jpg",
+      "caption": "A close-up product photograph of a fit male model wearing grey athletic running shorts, demonstrating the functionality of the zippered side pocket by placing a smartphone inside.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shorts fitness apparel, athletic wear product photo",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/81eM2S6nVuL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 68960,
+      "width": 786,
+      "height": 1000,
+      "total_pixels": 786000,
+      "basic_score": 0.8980279717042207,
+      "file_name": "olive-green-womens-athletic-running-shorts-high-waist.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an exceptional product photograph that perfectly matches the search query. It features high-resolution details showing fabric texture and stitching, excellent lighting on a clean white background, and no watermarks. It is a professional-grade e-commerce image.",
+      "file_name": "olive-green-womens-athletic-running-shorts-high-waist.jpg",
+      "caption": "A detailed product shot of women's dark olive green athletic running shorts featuring a wide, high-waisted elastic band and a 2-in-1 double-layer design with visible inner liner.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shorts fitness apparel, athletic wear product photo",
+    "image_info": {
+      "url": "https://rawganique.com/cdn/shop/products/adonis-hemp-knit-running-shorts-20230314-0K8A4494-2b_1024x1024.jpg?v=1678859502",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 204734,
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "basic_score": 0.9362795078725689,
+      "file_name": "black-athletic-running-shorts-mens-fitness-wear.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly matches the search query, presenting a high-quality product shot of athletic running shorts. The lighting is professional, highlighting the fabric texture and design details like the white piping and drawstring. The clean background ensures the focus remains entirely on the apparel, making it ideal for e-commerce or fitness content.",
+      "file_name": "black-athletic-running-shorts-mens-fitness-wear.jpg",
+      "caption": "Close-up front view of black mesh athletic running shorts with white piping and a drawstring waist, modeled on a male figure against a light blue background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Crossfit gym training photo, fitness equipment, athletic training environment",
+    "image_info": {
+      "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/newscms/2019_43/3066896/191023-crossfit-ac-1153p.jpg",
+      "img_format": "JPEG2000",
+      "mode": "RGB",
+      "file_size": 165380,
+      "width": 1500,
+      "height": 1000,
+      "total_pixels": 1500000,
+      "basic_score": 0.8432714210883829,
+      "file_name": "women-crossfit-training-medicine-ball-gym.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query and prompt, depicting a classic CrossFit environment with industrial aesthetics. The composition is excellent, showing a variety of functional exercises (medicine ball twists, tire jumps, lunges) simultaneously, creating a dynamic atmosphere. The lighting is natural and professional, with no visible watermarks.",
+      "file_name": "women-crossfit-training-medicine-ball-gym.jpg",
+      "caption": "A group of women training in an industrial CrossFit gym, featuring a woman in the foreground performing Russian twists with a medicine ball while others perform box jumps on tires and lunges with dumbbells in the background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Crossfit gym training photo, fitness equipment, athletic training environment",
+    "image_info": {
+      "url": "https://cdn.prod.website-files.com/63ac7a26d31a0ef64124b315/6453a7beaa190dc48810a326_5cb37c6f.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 1656529,
+      "width": 1600,
+      "height": 990,
+      "total_pixels": 1584000,
+      "basic_score": 0.8286651858768029,
+      "file_name": "male_athlete_crossfit_barbell_lift_gym.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is an excellent representation of the search query, capturing the intensity and environment of a CrossFit workout perfectly. The low-angle composition emphasizes the power of the lift, and the lighting is professional. The subject's expression adds dynamic energy to the shot.",
+      "file_name": "male_athlete_crossfit_barbell_lift_gym.jpg",
+      "caption": "A low-angle shot of a muscular male athlete with an expressive face lifting a heavy barbell with bumper plates in an industrial-style CrossFit gym.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Crossfit gym training photo, fitness equipment, athletic training environment",
+    "image_info": {
+      "url": "https://www.crossfit.com/wp-content/uploads/2024/06/28104219/2024-Crossfit-Double-Under-Workout-Workout-Of-The-Day-1024x576.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 159933,
+      "width": 1024,
+      "height": 576,
+      "total_pixels": 589824,
+      "basic_score": 0.8856127180247686,
+      "file_name": "crossfit-athletes-training-gym-rings.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 88.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "This image perfectly captures the essence of a CrossFit environment. It features iconic elements such as the rig, gymnastic rings, and athletes engaged in high-intensity training (specifically a muscle-up). The composition is dynamic, showing depth with foreground and background subjects, and the inclusion of a coach adds authenticity. The image is watermark-free and of high professional quality.",
+      "file_name": "crossfit-athletes-training-gym-rings.jpg",
+      "caption": "A dynamic scene inside a CrossFit box showing a male athlete performing a ring muscle-up while a female athlete prepares in the foreground and a coach observes the session.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Crossfit gym training photo, fitness equipment, athletic training environment",
+    "image_info": {
+      "url": "https://www.crossfit.com/wp-content/uploads/2024/07/24072857/Rest-Day-Workout-Of-The-Day-1024x576.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 129277,
+      "width": 1024,
+      "height": 576,
+      "total_pixels": 589824,
+      "basic_score": 0.8823952335513157,
+      "file_name": "crossfit-strength-in-depth-family-squat-training.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is excellent and highly relevant, clearly displaying a 'CrossFit Strength in Depth' banner and showing participants engaged in functional fitness movements (air squats). The inclusion of a child alongside adults highlights the community aspect of CrossFit. The lighting and focus are professional, with no visible watermarks.",
+      "file_name": "crossfit-strength-in-depth-family-squat-training.jpg",
+      "caption": "A group including a woman and a young boy performing synchronized air squats with arms raised during a CrossFit Strength in Depth event inside a large exhibition hall.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Crossfit gym training photo, fitness equipment, athletic training environment",
+    "image_info": {
+      "url": "https://www.bubsnaturals.com/cdn/shop/articles/crossfit-workouts-to-try-in-your-next-gym-session.jpg?v=1739277706&width=1200",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 207091,
+      "width": 1200,
+      "height": 800,
+      "total_pixels": 960000,
+      "basic_score": 0.9431058642789903,
+      "file_name": "crossfit-athletes-listening-to-coach-gym-floor.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "This image is an excellent match for the search query. It authentically captures the atmosphere of a CrossFit box, featuring athletes in a post-workout setting, a coach giving instructions, and distinct equipment like the rig, gymnastics rings, and wall balls. The composition is candid and professional without any watermarks.",
+      "file_name": "crossfit-athletes-listening-to-coach-gym-floor.jpg",
+      "caption": "A group of fit athletes resting on the rubber floor of a CrossFit gym, listening to a coach standing in the center, surrounded by training rigs and medicine balls.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Additional fitness t-shirt product photo, athletic wear, professional e-commerce",
+    "image_info": {
+      "url": "https://www.uberprints.com/content/products/flat/800x800/ada376_1_wht.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 40398,
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "basic_score": 0.8824964369755627,
+      "file_name": "white-adidas-athletic-performance-t-shirt-front-view.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image perfectly matches the search query, presenting a high-quality, professional e-commerce product shot of an athletic t-shirt. The lighting is even, the background is clean white, and the resolution allows for detailed inspection of the fabric and branding.",
+      "file_name": "white-adidas-athletic-performance-t-shirt-front-view.jpg",
+      "caption": "A front view of a white, short-sleeved Adidas athletic t-shirt featuring a subtle grey logo on the left sleeve and moisture-wicking fabric texture, set against a pure white background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Additional fitness t-shirt product photo, athletic wear, professional e-commerce",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/71hxGxVj4tL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 72203,
+      "width": 875,
+      "height": 1000,
+      "total_pixels": 875000,
+      "basic_score": 0.9102474993873189,
+      "file_name": "mens-black-athletic-tshirt-ecommerce-shot.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent representation of an athletic t-shirt product photo. It features professional studio lighting that highlights the muscle definition and fabric fit, high resolution showing texture, and a neutral background ideal for e-commerce listings.",
+      "file_name": "mens-black-athletic-tshirt-ecommerce-shot.jpg",
+      "caption": "A cropped studio shot of a fit male model wearing a fitted black crew-neck athletic t-shirt and dark grey sweatpants, standing against a plain light grey background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Additional fitness t-shirt product photo, athletic wear, professional e-commerce",
+    "image_info": {
+      "url": "https://twillory.com/cdn/shop/products/black_ATC001_F.png?v=1762967275&width=1920",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 1254352,
+      "width": 950,
+      "height": 1500,
+      "total_pixels": 1425000,
+      "basic_score": 0.8568593483951176,
+      "file_name": "mens-black-athletic-performance-tshirt-model.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image is a quintessential professional e-commerce product shot that perfectly aligns with the search query. It features excellent studio lighting, sharp resolution that highlights the fabric texture, and a clean, non-distracting background. The styling (smartwatch, athletic build) reinforces the 'fitness' context.",
+      "file_name": "mens-black-athletic-performance-tshirt-model.jpg",
+      "caption": "A professional studio photograph of a male model wearing a fitted black athletic t-shirt and grey shorts, posing against a clean white background suitable for e-commerce listings.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Additional fitness t-shirt product photo, athletic wear, professional e-commerce",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/71rhG2q0EoL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 42982,
+      "width": 773,
+      "height": 1000,
+      "total_pixels": 773000,
+      "basic_score": 0.8938815831631051,
+      "file_name": "multicolor-athletic-t-shirt-pack-ecommerce.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent example of professional e-commerce photography. It perfectly matches the search query by displaying a multi-pack of athletic t-shirts in a clean, cascading arrangement on a white background. The lighting highlights the fabric texture and cut effectively, and there are no distracting watermarks.",
+      "file_name": "multicolor-athletic-t-shirt-pack-ecommerce.jpg",
+      "caption": "A professional e-commerce product shot featuring a diagonal arrangement of five men's athletic performance t-shirts in lavender, mint, blue, olive, and black, showcasing raglan sleeves and a crew neck design.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Additional fitness t-shirt product photo, athletic wear, professional e-commerce",
+    "image_info": {
+      "url": "https://files.cdn.printful.com/o/upload/variant-image-jpg/04/04ea05bcb1c1c1f1b10721170347bc9a_l",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 173902,
+      "width": 700,
+      "height": 1000,
+      "total_pixels": 700000,
+      "basic_score": 0.8967621478051797,
+      "file_name": "blue-tie-dye-athletic-tshirt-gym-workout-model.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image is highly relevant, effectively showcasing the athletic t-shirt in a realistic gym context ('lifestyle product photography'). The clarity is excellent, allowing the viewer to see the mesh texture of the fabric. There are no watermarks. The framing focuses well on the upper body fit, though the lighting is warm gym lighting rather than neutral studio lighting.",
+      "file_name": "blue-tie-dye-athletic-tshirt-gym-workout-model.jpg",
+      "caption": "A male model sitting on a weight bench in a gym holding a dumbbell, wearing a short-sleeve white and blue tie-dye athletic t-shirt and matching shorts.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Fitness brand hero image, athletic wear lifestyle, dark moody gym photography, professional fitness campaign",
+    "image_info": {
+      "url": "https://images.pexels.com/photos/1229356/pexels-photo-1229356.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 39133,
+      "width": 1000,
+      "height": 750,
+      "total_pixels": 750000,
+      "basic_score": 0.9052291586073745,
+      "file_name": "dark-moody-fitness-bodybuilder-dumbbell-curl-hero.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 90.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly captures the 'dark moody gym photography' aesthetic with excellent professional lighting and high contrast. The composition includes ample negative space on the left, making it ideal for a hero image with text overlay. While the subject is wearing jeans rather than specific athletic wear (which might slightly miss the 'athletic wear' prompt nuance), the overall impact is perfect for general fitness, gym, or supplement branding.",
+      "file_name": "dark-moody-fitness-bodybuilder-dumbbell-curl-hero.jpg",
+      "caption": "A dramatic black and white photograph of a muscular man performing a bicep curl with a dumbbell, set against a dark background with atmospheric lighting, suitable for a fitness brand campaign.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Fitness brand hero image, athletic wear lifestyle, dark moody gym photography, professional fitness campaign",
+    "image_info": {
+      "url": "https://img.freepik.com/premium-photo/moody-monochrome-backdrop-innovative-gym-brand-concept_252600-4942.jpg?semt=ais_hybrid&w=740&q=80",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 43494,
+      "width": 740,
+      "height": 415,
+      "total_pixels": 307100,
+      "basic_score": 0.789074766857052,
+      "file_name": "dark-moody-gym-interior-bw-hero-background.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image aligns perfectly with the 'dark moody gym photography' and 'hero image' requirements. The lighting creates a dramatic atmosphere ideal for high-end fitness branding. While it lacks a human model for the 'athletic wear lifestyle' aspect, the composition serves as an excellent backdrop for text or product overlays.",
+      "file_name": "dark-moody-gym-interior-bw-hero-background.jpg",
+      "caption": "A dramatic black and white interior view of a gym with atmospheric lighting streaming through industrial windows, highlighting weight plates and gym equipment on a reflective floor.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Fitness brand hero image, athletic wear lifestyle, dark moody gym photography, professional fitness campaign",
+    "image_info": {
+      "url": "https://s3-alpha.figma.com/hub/file/2528413178/a138a9bb-b111-43db-b394-8f286d33a6fb-cover.png",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 333420,
+      "width": 1707,
+      "height": 960,
+      "total_pixels": 1638720,
+      "basic_score": 0.8506144234577429,
+      "file_name": "fitness_club_dark_hero_web_design.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is an excellent match for the search query, presenting a polished UI design for a fitness brand hero section. It effectively uses a dark background with high-contrast red accents to create a moody, energetic aesthetic appropriate for a gym campaign. The typography is bold and professional, and the composition directs attention effectively.",
+      "file_name": "fitness_club_dark_hero_web_design.jpg",
+      "caption": "A professional website hero image design for a fitness brand, featuring a female athlete in mid-run against a dark background with dynamic red diagonal stripes and bold white typography.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Fitness brand hero image, athletic wear lifestyle, dark moody gym photography, professional fitness campaign",
+    "image_info": {
+      "url": "https://images.pexels.com/photos/1431283/pexels-photo-1431283.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 24262,
+      "width": 500,
+      "height": 667,
+      "total_pixels": 333500,
+      "basic_score": 0.7954339740282071,
+      "file_name": "muscular-male-athlete-sitting-gym-bench-dark-moody-bw.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 98.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly encapsulates the 'dark moody gym photography' requirement. The composition is symmetrical and powerful, ideal for a hero image in a fitness campaign. The lighting emphasizes the subject's musculature, fitting the 'fitness brand' criteria flawlessly. The black and white style adds a professional, timeless quality.",
+      "file_name": "muscular-male-athlete-sitting-gym-bench-dark-moody-bw.jpg",
+      "caption": "A dramatic black and white full-body portrait of a muscular man sitting on a weight bench in a dark, atmospheric gym. He is shirtless with his hands clasped, staring intensely at the camera, surrounded by a subtle haze or chalk dust that highlights his physique.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Fitness brand hero image, athletic wear lifestyle, dark moody gym photography, professional fitness campaign",
+    "image_info": {
+      "url": "https://img.freepik.com/free-photo/tunisia-flag-handsome-young-muscular-man-black-background_559531-10964.jpg?semt=ais_hybrid&w=740&q=80",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 25092,
+      "width": 740,
+      "height": 493,
+      "total_pixels": 364820,
+      "basic_score": 0.8068580310303384,
+      "file_name": "dark-fitness-hero-bodybuilder-flexing-tunisia-flag.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 75.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 82.0,
+      "explanation": "The image captures the 'dark moody' aesthetic and 'hero image' composition perfectly, offering ample negative space on the right for text overlays. The lighting highlights muscle definition effectively. However, the projection of the Tunisian flag on the subject's back makes the image geographically specific, which may limit its utility for a generic, international fitness brand campaign.",
+      "file_name": "dark-fitness-hero-bodybuilder-flexing-tunisia-flag.jpg",
+      "caption": "A muscular male athlete flexing his bicep with an intense expression against a black background, featuring the Tunisian flag projecting onto his back and shoulder.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shoes and apparel, marathon training, professional running brand photo",
+    "image_info": {
+      "url": "https://static.owayo-cdn.com/newhp/img/magazin/richtigelaufkleidung-EN/the-right-running-clothes-670px.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 41790,
+      "width": 670,
+      "height": 447,
+      "total_pixels": 299490,
+      "basic_score": 0.7866499280429929,
+      "file_name": "urban-runner-stretching-fitness-apparel.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly aligns with the search query and prompt, showcasing high-quality running apparel in a professional, lifestyle context. The composition, lighting, and focus are excellent, effectively highlighting the leggings, hoodie, and shoes as requested without any distractions.",
+      "file_name": "urban-runner-stretching-fitness-apparel.jpg",
+      "caption": "A female runner in a grey hoodie and geometric patterned leggings performs a side lunge stretch on a city street, wearing running shoes and a phone armband during a workout.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shoes and apparel, marathon training, professional running brand photo",
+    "image_info": {
+      "url": "https://flipbelt.com/cdn/shop/collections/DSC06276.jpg?v=1758925429&width=750",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 72659,
+      "width": 750,
+      "height": 500,
+      "total_pixels": 375000,
+      "basic_score": 0.8164218916443196,
+      "file_name": "female-runner-lake-fitness-apparel-portrait.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is a high-quality, professional lifestyle shot that perfectly fits the 'running fitness apparel' query. The lighting and composition are excellent, conveying a 'marathon training' atmosphere. However, the specific prompt requested 'Running shoes,' which are not visible due to the image cropping at the thighs.",
+      "file_name": "female-runner-lake-fitness-apparel-portrait.jpg",
+      "caption": "A fit woman wearing technical running apparel, including a zip-front sports bra and utility shorts with a hydration belt, poses on a wooden pier by a lake during a sunny outdoor training session.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shoes and apparel, marathon training, professional running brand photo",
+    "image_info": {
+      "url": "https://avecsport.com/images/thumbs/0022496_best-running-clothes-what-to-wear-when-running.jpeg?&width=1870&height=555&mode=crop",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 423152,
+      "width": 1090,
+      "height": 610,
+      "total_pixels": 664900,
+      "basic_score": 0.9239119536723771,
+      "file_name": "male-runner-blue-windbreaker-street-training.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is professionally composed with excellent lighting and sharpness, fitting the 'professional running brand photo' aesthetic perfectly. While it showcases the upper-body apparel (jacket) effectively, the framing cuts off the legs, meaning the 'running shoes' mentioned in the prompt are not visible. No watermarks are present.",
+      "file_name": "male-runner-blue-windbreaker-street-training.jpg",
+      "caption": "A focused male athlete running outdoors on a residential street, wearing a blue hooded windbreaker and black shorts during marathon training.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shoes and apparel, marathon training, professional running brand photo",
+    "image_info": {
+      "url": "https://media.istockphoto.com/id/1231564358/photo/sportswoman-sprinting-in-the-city.jpg?s=612x612&w=0&k=20&c=T2oaylDZ1UNtuoyQB9zYfCyiFznia0ymHNbb94QoUko=",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 33117,
+      "width": 612,
+      "height": 408,
+      "total_pixels": 249696,
+      "basic_score": 0.7671654032508874,
+      "file_name": "female_runner_sprinting_stairs_fitness_apparel.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query and prompt. It features a dynamic, high-quality action shot of a runner that clearly showcases fitness apparel (leggings, jacket, shoes). The composition is professional, utilizing the stairs and sky to create a visually engaging backdrop suitable for commercial or editorial use.",
+      "file_name": "female_runner_sprinting_stairs_fitness_apparel.jpg",
+      "caption": "A determined female athlete sprints up a wide set of outdoor concrete stairs, wearing vibrant patterned leggings and orange running shoes against a blue sky with clouds.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Running shoes and apparel, marathon training, professional running brand photo",
+    "image_info": {
+      "url": "http://www.sundried.com/cdn/shop/articles/3aab9ae93729c094fcdfa87e6705ba47_37374a55-8911-443b-be05-8ac23b692120.jpg?v=1740664489",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 108068,
+      "width": 800,
+      "height": 1200,
+      "total_pixels": 960000,
+      "basic_score": 0.9062609423397866,
+      "file_name": "male-runner-red-athletic-gear-outdoor-training.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image is a high-quality, professional shot that perfectly fits the 'fitness apparel' and 'marathon training' aspects of the query. However, the prompt specifically requested 'running shoes,' which are cropped out of the frame. Despite this, the lighting, focus, and composition make it an excellent choice for branding.",
+      "file_name": "male-runner-red-athletic-gear-outdoor-training.jpg",
+      "caption": "A fit male athlete running on an outdoor dirt trail, wearing a red sleeveless athletic top, grey shorts, and black compression leggings during a training session.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Essential hoodie fitness apparel, basic athletic hoodie product photo",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/611vK+yRxXL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 39203,
+      "width": 683,
+      "height": 1000,
+      "total_pixels": 683000,
+      "basic_score": 0.8794373812171623,
+      "file_name": "white-basic-athletic-zip-up-hoodie-product-shot.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image is a perfect match for the search query, featuring a classic, basic athletic zip-up hoodie presented in a professional ghost mannequin style. The lighting is even, the fabric texture is crisp and clear, and the white background makes it ideal for e-commerce or catalog use. There are no watermarks or artifacts.",
+      "file_name": "white-basic-athletic-zip-up-hoodie-product-shot.jpg",
+      "caption": "A front-facing studio product shot of a basic white women's zip-up athletic hoodie with a drawstring hood and front pockets, displayed on an invisible mannequin.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Essential hoodie fitness apparel, basic athletic hoodie product photo",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/51iWZCkDtjL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 43433,
+      "width": 880,
+      "height": 1000,
+      "total_pixels": 880000,
+      "basic_score": 0.9081264316892182,
+      "file_name": "black-grey-colorblock-athletic-hoodie.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent representation of the search query. It features a clean, high-resolution product shot of a hoodie on a white background, perfect for e-commerce. The lighting is even, showing fabric texture clearly, and there are no watermarks.",
+      "file_name": "black-grey-colorblock-athletic-hoodie.jpg",
+      "caption": "A product photograph of a black athletic hoodie featuring a contrasting grey hood, cuffs, and bottom hem with white drawstrings, displayed on a white background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Essential hoodie fitness apparel, basic athletic hoodie product photo",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/61+YwO+yiVL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 36116,
+      "width": 675,
+      "height": 1000,
+      "total_pixels": 675000,
+      "basic_score": 0.877460748487239,
+      "file_name": "mens-black-zip-up-athletic-hoodie.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly aligns with the search query for a basic athletic hoodie. It is a high-quality, professional studio shot with excellent lighting and sharpness, highlighting the fabric texture and fit without any distractions or watermarks.",
+      "file_name": "mens-black-zip-up-athletic-hoodie.jpg",
+      "caption": "A model wearing a plain black zip-up athletic hoodie and grey shorts against a white background, showcasing the fit and design of essential fitness apparel.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Essential hoodie fitness apparel, basic athletic hoodie product photo",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/6139DSTN9TL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 44409,
+      "width": 904,
+      "height": 1000,
+      "total_pixels": 904000,
+      "basic_score": 0.9120967374381818,
+      "file_name": "beige-athletic-pullover-hoodie-product-shot.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent match for the search query, presenting a clean, professional product shot of an athletic hoodie on a white background. The lighting perfectly highlights the fabric texture and design features without any distractions or watermarks.",
+      "file_name": "beige-athletic-pullover-hoodie-product-shot.jpg",
+      "caption": "A studio product photograph of a beige long-sleeve athletic hoodie featuring a drawstring hood, kangaroo pocket, and ribbed cuffs, isolated on a white background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Essential hoodie fitness apparel, basic athletic hoodie product photo",
+    "image_info": {
+      "url": "https://m.media-amazon.com/images/I/61AQ2jIUstL._AC_UY1000_.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 40780,
+      "width": 781,
+      "height": 1000,
+      "total_pixels": 781000,
+      "basic_score": 0.8945110712690549,
+      "file_name": "light-blue-oversized-athletic-hoodie-product-shot.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 80.0,
+      "watermark_score": 100.0,
+      "overall_score": 85.0,
+      "explanation": "The image perfectly matches the search query for a 'basic athletic hoodie.' It showcases the product clearly on a model with a clean, distraction-free presentation typical of e-commerce. The lighting is even, showing the color and fit well. There are no watermarks.",
+      "file_name": "light-blue-oversized-athletic-hoodie-product-shot.jpg",
+      "caption": "A woman wearing an oversized, light blue basic pullover hoodie with a kangaroo pocket and drawstrings.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Sustainable fashion fitness, eco-friendly athletic wear, green lifestyle brand",
+    "image_info": {
+      "url": "https://idcreativedesign.co.uk/wp-content/uploads/2024/08/BASIS_netzero_sustainableprint.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 268024,
+      "width": 1024,
+      "height": 672,
+      "total_pixels": 688128,
+      "basic_score": 0.9171589952155261,
+      "file_name": "sustainable-sport-fitness-banners-basis-design.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 90.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image features high-quality, professional roll-up banners for a sustainable sports association, perfectly matching the visual aesthetic required for a 'sustainable fitness brand.' The lime green and black color palette strongly conveys the eco-friendly theme, and the action-oriented sports imagery aligns well with fitness. The image is a clean, sharp mockup free of watermarks.",
+      "file_name": "sustainable-sport-fitness-banners-basis-design.jpg",
+      "caption": "A set of three professional roll-up banners for BASIS (British Association for Sustainable Sport), featuring a lime green and black color scheme with action shots of various sports including running, cycling, and rowing, alongside sustainability principles.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Sustainable fashion fitness, eco-friendly athletic wear, green lifestyle brand",
+    "image_info": {
+      "url": "https://ecocult.com/wp-content/uploads/2022/10/activewear-bedsbanner.png",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 67210,
+      "width": 1280,
+      "height": 769,
+      "total_pixels": 984320,
+      "basic_score": 0.9367887639523241,
+      "file_name": "sustainable-fitness-wear-woman-stretching-teal-wall.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "This image is an excellent match for a sustainable fitness brand banner. The subject is wearing sneakers that resemble a well-known sustainable footwear brand (Veja), which strongly signals eco-conscious fashion. The composition is dynamic and horizontal, making it perfect for a web banner. The vibrant color contrast between the teal background and brick wall creates a modern, high-energy aesthetic that fits the 'lifestyle' prompt perfectly.",
+      "file_name": "sustainable-fitness-wear-woman-stretching-teal-wall.jpg",
+      "caption": "A woman wearing black eco-friendly activewear and white sustainable sneakers stretches her leg against a brick wall in front of a vibrant teal background under bright sunlight.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Sustainable fashion fitness, eco-friendly athletic wear, green lifestyle brand",
+    "image_info": {
+      "url": "https://images.prismic.io/sportsshoesprod/46b2553f-2fb8-4506-8097-781bf8ff339a_Skins%20-%20Brand%20Store%20-%20banner-2.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 444708,
+      "width": 1920,
+      "height": 800,
+      "total_pixels": 1536000,
+      "basic_score": 0.8383308875341675,
+      "file_name": "skins-mens-compression-wear-outdoor-fitness-banner.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 80.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 85.0,
+      "explanation": "The image is a high-quality, professionally designed banner featuring athletic wear in an outdoor setting, which aligns well with the 'green lifestyle' and 'fitness' aspects of the prompt. The resolution is excellent and the composition is dynamic. However, the specific branding ('SKINS') makes it a specific brand asset rather than a generic concept image for sustainable fashion, though the outdoor backdrop supports the eco-friendly narrative.",
+      "file_name": "skins-mens-compression-wear-outdoor-fitness-banner.jpg",
+      "caption": "A promotional banner for the SKINS Men's Collection featuring a male athlete in black compression gear shown in three panels—crouching, standing, and sprinting—set against a natural outdoor background with modern grid design elements.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Women's fitness apparel lifestyle, athletic clothing, professional fitness brand photography",
+    "image_info": {
+      "url": "https://cdn.luxe.digital/media/2021/01/14125833/best-women-activewear-athleisure-brands-outdoor-voices-luxe-digital%402x.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 335286,
+      "width": 1650,
+      "height": 1100,
+      "total_pixels": 1815000,
+      "basic_score": 0.8118818878076423,
+      "file_name": "diverse-womens-group-trail-running-fitness-apparel.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 100.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 98.0,
+      "explanation": "The image perfectly encapsulates the search query with a diverse group of women participating in outdoor fitness activities. The lighting is warm and professional (likely golden hour), the clothing is clearly visible and varied, and the composition conveys movement and inclusivity. It is an excellent example of high-quality lifestyle brand photography.",
+      "file_name": "diverse-womens-group-trail-running-fitness-apparel.jpg",
+      "caption": "A diverse group of women jogging together on a sunny desert trail lined with cacti, showcasing a variety of colorful athletic wear including sports bras, leggings, and shorts.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Women's fitness apparel lifestyle, athletic clothing, professional fitness brand photography",
+    "image_info": {
+      "url": "https://theloftresale.com/cdn/shop/collections/image_0a8a7f3b-f158-4d99-a28b-6ef531e1bc84.jpg?v=1694709786",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 73331,
+      "width": 1000,
+      "height": 667,
+      "total_pixels": 667000,
+      "basic_score": 0.894113075973685,
+      "file_name": "blonde-woman-purple-athletic-wear-stretching-urban.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly matches the search query for women's athletic wear lifestyle photography. The subject is clearly showcasing the fitness apparel in a dynamic, professional pose suitable for brand marketing. The lighting is soft and flattering, the resolution is high, and the urban background adds a trendy lifestyle aesthetic without distracting from the clothing. There are no visible watermarks.",
+      "file_name": "blonde-woman-purple-athletic-wear-stretching-urban.jpg",
+      "caption": "A fit young woman with long blonde hair performs a side lunge stretch on a concrete surface, modeling a matching ribbed purple sports bra and leggings set with white sneakers.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Women's fitness apparel lifestyle, athletic clothing, professional fitness brand photography",
+    "image_info": {
+      "url": "https://media.istockphoto.com/id/1488251472/photo/trendy-athletic-women-indoors.jpg?s=612x612&w=0&k=20&c=C5Hcin9sFt1_z51WHySIr58a1jkDDnrTNPUPXuq-95g=",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 41493,
+      "width": 612,
+      "height": 408,
+      "total_pixels": 249696,
+      "basic_score": 0.7684474907735432,
+      "file_name": "diverse_womens_athletic_wear_studio_lifestyle.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image perfectly aligns with the search query, featuring a diverse group of women modeling athletic wear in a professional studio setting. The lighting, composition, and styling are excellent for brand or lifestyle usage. The image is sharp and free of obtrusive watermarks.",
+      "file_name": "diverse_womens_athletic_wear_studio_lifestyle.jpg",
+      "caption": "A diverse group of five women standing in a line posing confidently in profile, wearing colorful matching athletic sets including sports bras and leggings against a draped beige studio background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Women's fitness apparel lifestyle, athletic clothing, professional fitness brand photography",
+    "image_info": {
+      "url": "https://hips.hearstapps.com/hmg-prod/images/workout-clothes-main-67b7846c575ef.png?crop=0.663xw:0.995xh;0.337xw,0.00481xh&resize=1200:*",
+      "img_format": "PNG",
+      "mode": "RGBA",
+      "file_size": 549746,
+      "width": 1200,
+      "height": 1201,
+      "total_pixels": 1441200,
+      "basic_score": 0.8983686341106242,
+      "file_name": "womens-fitness-apparel-athletic-wear-collage.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 80.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 85.0,
+      "explanation": "The image features high-quality, professional studio photography that perfectly matches the 'athletic clothing' and 'brand photography' aspects of the prompt. However, the graphic red and blue background makes it more of an editorial or e-commerce lookbook shot rather than a traditional 'lifestyle' photo, which usually implies a real-world environment (gym, outdoors).",
+      "file_name": "womens-fitness-apparel-athletic-wear-collage.jpg",
+      "caption": "A composite studio shot of a female model displaying two athletic outfits against a graphic red and blue background; on the left, she wears a blue half-zip top with black bike shorts, and on the right, a black sports bra with teal leggings.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Men's fitness apparel collection, athletic clothing flat lay, professional e-commerce",
+    "image_info": {
+      "url": "https://cdn.shopify.com/s/files/1/1176/9346/files/bog_post_photo_2.jpg?v=1561594556",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 231963,
+      "width": 1600,
+      "height": 866,
+      "total_pixels": 1385600,
+      "basic_score": 0.9092223407594342,
+      "file_name": "mens_compression_gym_wear_lifestyle.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 80.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 85.0,
+      "explanation": "The image is a high-quality, professional lifestyle shot showcasing men's athletic wear in a relevant gym setting. It aligns well with the general search query for an athletic wear collection. However, it deviates from the specific 'flat lay' instruction in the prompt, as it features a live model rather than clothing arranged on a surface.",
+      "file_name": "mens_compression_gym_wear_lifestyle.jpg",
+      "caption": "A fit male athlete resting on a barbell in a gym, wearing a navy blue long-sleeve compression top, matching compression leggings, and grey athletic shorts.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Men's fitness apparel collection, athletic clothing flat lay, professional e-commerce",
+    "image_info": {
+      "url": "https://i0.wp.com/www.society19.com/wp-content/uploads/2017/09/10-mens-atletic-outfits-every-girl-loves.jpg?fit=768%2C472&ssl=1",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 82237,
+      "width": 767,
+      "height": 472,
+      "total_pixels": 362024,
+      "basic_score": 0.8090035124137047,
+      "file_name": "mens-athletic-lifestyle-wear-sitting-on-stairs.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 70.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 80.0,
+      "explanation": "The image is of high quality and perfectly showcases men's athletic wear in a professional lifestyle setting. However, it significantly deviates from the prompt's specific request for a 'flat lay' style image, as it features a model in an outdoor environment rather than clothing laid out on a surface. Despite this format mismatch, it is an excellent image for the general search query.",
+      "file_name": "mens-athletic-lifestyle-wear-sitting-on-stairs.jpg",
+      "caption": "A fit male athlete rests on concrete outdoor steps wearing a blue long-sleeve performance shirt, grey joggers, and running shoes.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Men's fitness apparel collection, athletic clothing flat lay, professional e-commerce",
+    "image_info": {
+      "url": "https://underarmour.scene7.com/is/image/Underarmour/FW25_Q4_ColdGear_M_AMRFtbl_WYF_1_1?qlt=85&wid=767&hei=767",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 52325,
+      "width": 767,
+      "height": 767,
+      "total_pixels": 588289,
+      "basic_score": 0.8727766810849407,
+      "file_name": "mens-athletic-wear-model-white-compression-shirt-football.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 80.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 88.0,
+      "explanation": "The image is a high-quality professional studio portrait that aligns well with the search query for a men's athletic wear collection. However, it does not match the specific 'flat lay' style requested in the prompt, as it features a live model rather than clothing arranged on a flat surface. Despite this stylistic difference, the image quality, lighting, and composition are excellent for e-commerce.",
+      "file_name": "mens-athletic-wear-model-white-compression-shirt-football.jpg",
+      "caption": "A male athlete modeling a white Under Armour compression mock-neck shirt and black shorts, holding a football with yellow gloves against a studio grey background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Men's fitness apparel collection, athletic clothing flat lay, professional e-commerce",
+    "image_info": {
+      "url": "https://i.insider.com/5eb30cebcdfd480f6471ee29?width=800&format=jpeg&auto=webp",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 84232,
+      "width": 800,
+      "height": 600,
+      "total_pixels": 480000,
+      "basic_score": 0.8499926660330869,
+      "file_name": "mens_urban_lifestyle_athletic_wear_shoot.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 70.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 75.0,
+      "explanation": "The image successfully depicts men's athletic wear in a lifestyle context, which fits the general search query well. However, it does not match the specific requirement in the prompt for a 'flat lay' style, as it features models posing outdoors rather than clothing laid out on a surface.",
+      "file_name": "mens_urban_lifestyle_athletic_wear_shoot.jpg",
+      "caption": "Two men posing in an urban setting wearing casual athletic wear, including t-shirts, joggers, and sneakers, with skyscrapers in the background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Foundation t-shirt fitness apparel, basic tee product photo",
+    "image_info": {
+      "url": "https://www.musclefitbasics.com/cdn/shop/products/whitecrew-mfb_1080x.jpg?v=1741231866",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 118747,
+      "width": 1080,
+      "height": 1350,
+      "total_pixels": 1458000,
+      "basic_score": 0.8571330422460357,
+      "file_name": "basic-white-fitness-tshirt-mens-apparel.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent match for the search query and prompt. It clearly displays a basic white t-shirt on a model with a fitness-oriented physique, effectively showcasing the fit and material. The lighting is professional, the resolution is high, and there are no distractions or watermarks.",
+      "file_name": "basic-white-fitness-tshirt-mens-apparel.jpg",
+      "caption": "A cropped studio shot of a muscular man wearing a fitted basic white crew-neck t-shirt and blue jeans against a neutral grey background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Foundation t-shirt fitness apparel, basic tee product photo",
+    "image_info": {
+      "url": "http://www.musclefitbasics.com/cdn/shop/files/main-white-heavyweight-muscle-fit-300gsm-tshirt-full-body_1_4d77ebbe-87f9-4981-89ef-c5c4c7e6ff97.jpg?v=1697332495",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 38741,
+      "width": 1080,
+      "height": 1350,
+      "total_pixels": 1458000,
+      "basic_score": 0.8495476336573969,
+      "file_name": "white-fitness-tshirt-side-profile-muscular-fit.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 90.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is an excellent match for the search query, featuring a fitted basic white t-shirt on a muscular model, clearly implying fitness apparel. The side profile effectively showcases the fit on the arms and chest. The lighting is professional studio quality with no watermarks.",
+      "file_name": "white-fitness-tshirt-side-profile-muscular-fit.jpg",
+      "caption": "Side profile studio shot of a muscular male model wearing a plain white fitted crew-neck t-shirt and dark blue pants.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Foundation t-shirt fitness apparel, basic tee product photo",
+    "image_info": {
+      "url": "https://tailoredathlete.com/cdn/shop/files/whiteessentialt-109copy.jpg?v=1749874736",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 82262,
+      "width": 800,
+      "height": 1200,
+      "total_pixels": 960000,
+      "basic_score": 0.9036981537119203,
+      "file_name": "white-muscle-fit-tshirt-fitness-mens-apparel.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image perfectly aligns with the search query, featuring a high-quality fitness-style white t-shirt on a muscular model. The lighting, sharpness, and minimal background make it an ideal product photo. There are no watermarks or distractions.",
+      "file_name": "white-muscle-fit-tshirt-fitness-mens-apparel.jpg",
+      "caption": "A muscular male model wearing a fitted white short-sleeve t-shirt with a small logo on the chest, paired with olive green trousers, posing against a minimal grey concrete background.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "Foundation t-shirt fitness apparel, basic tee product photo",
+    "image_info": {
+      "url": "https://shop.jazzercise.com/media/catalog/product/cache/94838e9d4e2f87615d2db5f58aebb14e/8/1/8149-1_o3wlp6twwfnwvvds.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 99241,
+      "width": 800,
+      "height": 1000,
+      "total_pixels": 800000,
+      "basic_score": 0.9024676982359625,
+      "file_name": "white-jazzercise-fitness-tshirt-product-photo.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image is a high-quality professional studio shot that matches the fitness apparel theme perfectly. The lighting and resolution are excellent. The only slight deviation from a generic 'basic' search is the prominent 'Jazzercise' branding on the chest, which makes it specific merchandise rather than a plain unbranded tee.",
+      "file_name": "white-jazzercise-fitness-tshirt-product-photo.jpg",
+      "caption": "A smiling woman posing with hands on hips against a white studio background, wearing a white crew-neck t-shirt with the 'JAZZERCISE' logo and black athletic leggings.",
+      "recommend": true,
+      "error": ""
+    }
+  }
+]
